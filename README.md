@@ -18,8 +18,9 @@
   5. [Signature weapons](guides/tiles-survive-guide.html#c5)
   6. [Other squad power](guides/tiles-survive-guide.html#c6): Chief Collection, pets, titans
   7. [Settlement](guides/tiles-survive-guide.html#c7)
-  8. [Research](guides/tiles-survive-guide.html#cR)
-  9. [Stores](guides/tiles-survive-guide.html#c9)
+  8. [Nuclear Age](guides/tiles-survive-guide.html#cN): fuel costs, building requirements and upgrade order
+  9. [Research](guides/tiles-survive-guide.html#cR)
+  10. [Stores](guides/tiles-survive-guide.html#c9)
 
 ## License
 
